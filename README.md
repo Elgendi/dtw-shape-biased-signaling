@@ -24,4 +24,3 @@ numpy, scipy, matplotlib, seaborn, tslearn
 
 ## Usage
 Run the notebook sequentially in Google Colab or in a local Jupyter environment.
-# dtw-shape-biased-signaling
